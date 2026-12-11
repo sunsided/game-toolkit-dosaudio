@@ -304,9 +304,9 @@ dependencies = [
 
 [[package]]
 name = "game-toolkit-audio"
-version = "0.11.2"
+version = "0.13.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2cc4a559e97c241668fd3daccfa4ce76cd2b7068e1d3761e47341a7e59e73d2e"
+checksum = "3680a2916a8523dde265e819f46775ae577e3abf85006b8f73291d460a888b2d"
 dependencies = [
  "anyhow",
  "kira",
@@ -1069,9 +1069,9 @@ dependencies = [
 
 [[package]]
 name = "synthie"
-version = "0.8.0"
+version = "0.11.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bcbc665a9e6e62965aa409fbff4ce18832af0436d1574ef13e336a14ba9795c2"
+checksum = "11b862753df7847eb9c02cf676c46848cde6941d881c2737860cea65031b4a5f"
 
 [[package]]
 name = "thiserror"

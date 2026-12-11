@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Require game-toolkit-audio 0.13 (was 0.11) and synthie 0.11 (was exactly 0.8.0);
+  the `synthie` requirement is now a caret range.
+
 ## [0.1.6] - 2026-11-09
 
 - Verify caller-ROM CM-32L v1.00/v1.02 synthesis in debug/release, including
